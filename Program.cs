@@ -15,7 +15,8 @@ namespace C_Sharp_P58            // простори імен групують �
             // за це відповідає окремий модуль платформи - GC Garbage Collector
             // new Intro.Strings().Run();
             // new Types.Classes().Demo();
-            new Types.Pract1().Start();
+            // new Types.Pract1().Start();
+            new Intro.Exeptions().Run();
         }
     }
 }
