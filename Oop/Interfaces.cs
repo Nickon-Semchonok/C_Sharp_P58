@@ -11,6 +11,8 @@ namespace C_Sharp_P58.Oop
             IPublication[] publications = [
                 new Post() { Content="Hello" },
                 new Massage() {Text="Hi"},
+                new Post() { Content="Hello" },
+                new Massage() {Text="World"},
                 ];
             foreach (var publication in publications)
             {
